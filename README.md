@@ -1,0 +1,2 @@
+# ZENIN-NUMBER
+ZENIN NUMBER (Z_n) - Definition
